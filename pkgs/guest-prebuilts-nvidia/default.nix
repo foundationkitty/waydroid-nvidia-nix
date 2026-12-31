@@ -6,12 +6,12 @@
 }:
 
 let
-  version = "0.2.0";
+  version = "0.4.0";
 
   tarball = fetchurl {
     name = "waydroid-nvidia-guest-prebuilts-v${version}.tar.zst";
     url = "https://github.com/Shiro836/waydroid-nvidia/releases/download/v${version}/waydroid-nvidia-guest-prebuilts-v${version}.tar.zst";
-    hash = "sha256-fdCYwB4AFZ2mazJJhy1IdzvTRJqq536sI6uR/Kvjztw=";
+    hash = "sha256-r82Hjf4X+CIgWqGAOke3HhmCcfnb7Ep8fpF6xWt0YpA=";
   };
 in
 stdenv.mkDerivation {

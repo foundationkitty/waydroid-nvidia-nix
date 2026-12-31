@@ -5,7 +5,7 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     wnv-src = {
-      url = "github:Shiro836/waydroid-nvidia/v0.2.0";
+      url = "github:Shiro836/waydroid-nvidia/v0.4.0";
       flake = false;
     };
   };

@@ -27,7 +27,7 @@
 }:
 
 let
-  version = "0.2.0";
+  version = "0.4.0";
   tag = "v${version}";
 
   # Everything the runtime looks up on PATH, minus python3: every entry point already has an
@@ -205,7 +205,6 @@ PY
       'After=sys-subsystem-waydroid_nvidia-render.device' \
       "" \
       '[Service]' \
-      'ExecStartPre=' \
       "ExecStartPre=$wd_python $out/lib/waydroid-nvidia/native/dev/driver-mode verify-active")
     if [ "$(cat "$dropin")" != "$expected" ]; then
       echo "upstream's render_override() changed: mirror it in modules/nixos/waydroid-nvidia.nix" >&2

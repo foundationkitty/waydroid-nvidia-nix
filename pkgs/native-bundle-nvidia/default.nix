@@ -5,10 +5,10 @@
 { fetchurl }:
 
 let
-  version = "0.2.0";
+  version = "0.4.0";
 in
 fetchurl {
   name = "waydroid-nvidia-native-x86_64-v${version}.tar.zst";
   url = "https://github.com/Shiro836/waydroid-nvidia/releases/download/v${version}/waydroid-nvidia-native-x86_64-v${version}.tar.zst";
-  hash = "sha256-M8n3X6IWxTgo6T6PsqTmNWLjqyeyTIEmiHnuSDkPzPg=";
+  hash = "sha256-tu5QPHdRjicjJY8MuchZooH3CCyuVZrcygHMYDl0xIo=";
 }

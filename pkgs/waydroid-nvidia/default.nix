@@ -13,7 +13,7 @@
 
 let
   pname = "waydroid-nvidia";
-  version = "0.2.0";
+  version = "0.4.0";
 
   # Pinned upstream commit from packaging/ci/pins.env
   waydroid-src = builtins.fetchGit {

@@ -11,7 +11,7 @@
 }:
 
 let
-  version = "0.2.0";
+  version = "0.4.0";
   base = "https://github.com/Shiro836/waydroid-nvidia/releases/download/v${version}";
   imageName = "waydroid-nvidia-vendor-x86_64-v${version}.zip";
   channelName = "waydroid-nvidia-vendor-ota-v${version}.json";
@@ -22,7 +22,7 @@ linkFarm "waydroid-nvidia-vendor-x86_64-v${version}" [
     path = fetchurl {
       name = imageName;
       url = "${base}/${imageName}";
-      hash = "sha256-aSoO60XCiEkvZt26W3fqFfAPiOylNUsEjsSx51Ku4ps=";
+      hash = "sha256-xImZXA8Hn0ICVxzMeROQlTYWG4DIB8GXI5QKCSCo5W0=";
     };
   }
   {
@@ -30,7 +30,7 @@ linkFarm "waydroid-nvidia-vendor-x86_64-v${version}" [
     path = fetchurl {
       name = channelName;
       url = "${base}/${channelName}";
-      hash = "sha256-KUCgTXG6JuMvhexyI7GTRKicueyq/eSnFar5z/TuPGA=";
+      hash = "sha256-JMKh5swRmHoqmsxxb2psBp0DmbJMZPJapdKXzcBlXXk=";
     };
   }
 ]
